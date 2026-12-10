@@ -1,0 +1,13 @@
+# Test Report - Sales Performance Dashboard
+
+| ID | Scenario | Expected | Actual | Result |
+|---|---|---|---|---|
+| TC_SALES_01 | Compare Total Revenue KPI with sum of cleaned data | Both values match | KPI = 2,297,200.86. Sum of Sales in cleaned data = 2,297,200.86 | Pass |
+| TC_SALES_02 | Check cleaned dataset for duplicates | No duplicate rows remain | Rows before: 9,994, after Remove Duplicates: 9,994. 0 duplicates found | Pass |
+| TC_SALES_03 | Select a Region in the slicer | All charts and KPIs update to that region | Region = West. Total Revenue KPI = 725,458. All 4 charts and 5 KPI cards updated | Pass |
+| TC_SALES_04 | Select Year and Category together | Charts show only matching data | Year = 2017, Category = Technology. Total Revenue KPI = 2,71,731 . All charts and KPIs updated | Pass |
+| TC_SALES_05 | Region totals vs overall total | Totals match | Central 501,239.89 + East 678,781.24 + South 391,721.91 + West 725,457.82 = 2,297,200.86 = KPI | Pass |
+| TC_SALES_06 | Check revenue trend chart | Months in correct order with correct values | Months appear Jan to Dec for 2014 to 2017. Peak month = November. Initially sorted alphabetically, fixed with Sort by Column 11 | Pass |
+| TC_SALES_07 | Clear all filters | Dashboard returns to full data view | After clearing Year, Region and Category slicers, Total Revenue KPI returned to 2,297,201 | Pass |
+| TC_SALES_08 | Review charts for titles, labels, number formats | All charts clear and easy to read | All 4 charts have titles. KPI cards use number and % formats | Pass |
+| TC_SALES_09 | Avg Order Value = Total Revenue / Total Orders | Values match | 2,297,200.86 / 5,009 = 458.61. KPI card = 458.61 | Pass |
